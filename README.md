@@ -5,5 +5,5 @@
 <p align="center">
   <a href="https://abubakkar23.github.io/portfolio/">Portfolio</a> ·
   <a href="https://github.com/abubakkar23">GitHub</a> ·
-  <a href="mailto:contact@abubakkar.com">Email</a>
+  <a href="https://skyforix.com">Skyforix</a>
 </p>
