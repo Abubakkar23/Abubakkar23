@@ -88,6 +88,11 @@ def art(kind, colour):
     if kind == "hand":
         return (f'<path {s} d="M42 92V52a6 6 0 0 1 12 0v18V34a6 6 0 0 1 12 0v36V40a6 6 0 0 1 12 0v32V50a6 6 0 0 1 12 0v32c0 16-10 26-25 26s-22-8-30-24l-8-14a6 6 0 0 1 10-6z"/>'
                 f'<circle class="pulse" cx="60" cy="30" r="14" {s}/>')
+    if kind == "pip":
+        return (f'<g class="hover"><path {s} d="M60 34V22"/><circle class="pulse" cx="60" cy="17" r="6" fill="{colour}"/>'
+                f'<rect x="28" y="34" width="64" height="48" rx="18" {s}/><g class="blink" style="transform-origin:60px 58px">'
+                f'<rect x="44" y="51" width="8" height="14" rx="4" fill="{colour}"/><rect x="68" y="51" width="8" height="14" rx="4" fill="{colour}"/></g>'
+                f'<rect x="44" y="84" width="32" height="10" rx="5" {s}/><path {s} d="M50 96V108M70 96V108"/></g>')
     if kind == "eyes":
         return "".join(f'<circle cx="{x}" cy="60" r="26" {s}/><g class="look"><circle cx="{x}" cy="60" r="11" fill="{colour}"/><circle cx="{x + 4}" cy="56" r="3" fill="#fff"/></g>' for x in (32, 90))
     if kind == "browser":
@@ -133,6 +138,7 @@ CARDS = [
     ("robot-eyes", "eyes", "Robot Eyes", "OPEN SOURCE", ["Face-tracking animatronic", "eyes that follow you"], "Raspberry Pi 4 · Python", MINT),
     ("browser-theme", "browser", "Graphite Browser", "OPEN SOURCE", ["Neon tabs and a new tab page", "for Edge and Chrome"], "CSS · JavaScript", VIOLET),
     ("ide-theme", "code", "Graphite IDE", "OPEN SOURCE", ["A calm dark theme for", "Antigravity IDE and VS Code"], "Python · JSON", AMBER),
+    ("desktop-pet", "pip", "Pip Desktop Pet", "OPEN SOURCE", ["A robot on your taskbar that", "keeps your reminders"], "Python · PySide6", MINT),
     ("lunar-rover", "rover", "Lunar Rover", "ISRO IRoC-U 2024", ["Autonomous navigation", "and crater evasion"], "ROS · Jetson Nano · LiDAR", MINT),
     ("jarvis", "bot", "Jarvis AI", "KSCST · COLLEGE TOP PROJECT", ["Voice companion with touch-", "based emotion detection"], "Raspberry Pi · Arduino", VIOLET),
     ("drone", "drone", "Hybrid Drone", "KSCST QUALIFIER", ["Solar-assisted UAV for", "disaster relief"], "Arduino C · Python · Naza M Lite", BLUE),

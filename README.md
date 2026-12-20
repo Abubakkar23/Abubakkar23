@@ -35,6 +35,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Abubakkar23/desktop-pet"><img src="assets/desktop-pet.svg" width="49%" alt="Pip desktop pet" /></a>
+</p>
+
+<p align="center">
   <img src="assets/title-builds.svg" width="100%" alt="Robotics and hardware" />
 </p>
 
